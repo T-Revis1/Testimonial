@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     /* min-height: 100dvh; * */
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2%;
+    
+}
+.container{
+    /width:20%;
+    height: 100%; 
+     background-color:rgb(255, 244, 244); 
+    /* padding: 10px; */
+    display: grid;
+    /* align-items: center; */
+    justify-content: center;
+    gap: 1em;
+    grid-template-columns: 250px 250px 250px 250px;
+    grid-template-rows: 250px 250px;
+    grid-template-areas: 
+    "box1 box1 box2 box3"
+    "box4 box5 box5 box3";
+    
+}
+
+
+.item1{
+    background-color: rgb(140, 89, 160);
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-size: medium;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    /* box-shadow: 50%; */
+color: rgb(245, 236, 236);
+}
+.item2{
+    background-color: grey;
+    font-family: Arial, sans-serif;
+    font-size: medium;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    color: rgb(245, 239, 239);
+}
+
+.item2 img{
+    background-image: url(/asset/images/jonathan.jpg);
+}
+.item3{
+    background-color: white;
+    font-family: Arial, sans-serif;
+    font-size: medium;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    color: grey;
+}
+.item4{
+    background-color:white;
+    font-family: Arial, sans-serif;
+    font-size: medium;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    color: grey;
+}
+.item5{
+    background-color: rgb(11, 11, 37);
+    font-family: Arial, sans-serif;
+    font-size: medium;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+color: rgb(230, 224, 224);
+}
+
+.inner{
+    font-size: small;
+    margin-top: 10px;
+}
+.inner2{
+   font-size: 15px; 
+   margin-top: 10px;
+}
+.inner3{
+font-size: small;
+    margin-top: 10px;
+}
+
+.inner4{
+font-size: small;
+    margin-top: 10px;
+}
+
+.inner5{
+font-size: small;
+    margin-top: 10px;
+}
+
+.outer1{
+    margin-top: 10px;
+}
+.outer2{
+    margin-top: 10px;
+}
+.outer3{
+    margin-top: 10px;
+}
+.outer4{
+    margin-top: 10px;
+}
+.outer5{
+    margin-top: 10px;
+}
+
+
+
+
